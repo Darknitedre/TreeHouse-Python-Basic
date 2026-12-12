@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B · Work order · AM Auto Repair Mobile hero direction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:wght@500;700;900&family=Libre+Franklin:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,p,ul,figure{margin:0;padding:0}
+ul{list-style:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.f span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ico{width:20px;height:20px;flex:none}
+.menu{display:none;background:none;border:0;padding:8px;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (max-width:760px){.wrap{padding:0 18px}}
+
+:root{--canary:#F5D94E;--ink:#1B3A8C;--ink-deep:#122A68;--paper:#FFFFFF;--pink:#F2B4BF;--stamp:#D43D1F;--graphite:#22252B;--focus:#122A68}
+body{font-family:"Libre Franklin",system-ui,sans-serif;background:var(--canary);color:var(--ink-deep);font-size:17px;line-height:1.5}
+.top .wrap{display:flex;align-items:center;gap:24px;height:78px;background:linear-gradient(var(--ink),var(--ink)) 28px 100%/calc(100% - 56px) 2px no-repeat}
+.top .logo img{height:44px}
+.top nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:14.5px}
+.top nav a[aria-current],.top nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.tel{font-weight:700;display:flex;align-items:center;gap:7px;white-space:nowrap;border:2px solid var(--ink);padding:9px 14px;border-radius:4px}
+.book{background:var(--ink);color:#fff;font-weight:700;padding:11px 16px;border-radius:4px;white-space:nowrap;font-size:15px}
+.book:hover{background:var(--ink-deep)}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;padding-top:54px;padding-bottom:64px;align-items:start}
+h1{font-family:Besley,serif;font-weight:900;color:var(--ink);font-size:clamp(42px,5.5vw,80px);line-height:.98;letter-spacing:-.015em}
+.places{font-family:Besley,serif;font-weight:700;font-size:clamp(22px,2.2vw,30px);margin-top:18px;color:var(--ink-deep)}
+.lead{margin-top:10px;font-size:18px;max-width:46ch;color:#1d2440}
+.photo{margin-top:34px;background:#fff;padding:10px 10px 12px;transform:rotate(-1.4deg);box-shadow:0 2px 0 rgba(18,42,104,.25),0 18px 30px -14px rgba(18,42,104,.55);width:min(100%,560px)}
+.photo img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:80% 50%}
+.photo figcaption{font-family:Kalam,cursive;font-size:19px;color:var(--graphite);padding:8px 4px 0;line-height:1.2}
+
+.sheet{position:relative;transform:rotate(1.1deg);margin-top:4px}
+.sheet::before,.sheet::after{content:"";position:absolute;inset:0;border-radius:2px}
+.sheet::before{background:var(--pink);transform:translate(10px,12px) rotate(.9deg)}
+.sheet::after{background:#FBF3B8;transform:translate(5px,6px) rotate(.4deg);box-shadow:0 0 0 1px rgba(18,42,104,.15)}
+.sheet form{position:relative;z-index:1;background:var(--paper);border-radius:2px;padding:26px 28px 24px;box-shadow:0 0 0 1px rgba(18,42,104,.2),0 24px 40px -22px rgba(18,42,104,.6)}
+.sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;border-bottom:3px double var(--ink);padding-bottom:14px}
+.sheet-head img{height:38px}
+.callno{text-align:right;font-size:13px;font-weight:600;color:var(--ink);line-height:1.2}
+.callno b{display:block;white-space:nowrap;font-family:Besley,serif;font-weight:700;font-size:23px;color:var(--stamp);letter-spacing:.02em;margin-top:2px}
+.sheet h2{font-family:Besley,serif;font-weight:900;font-size:32px;color:var(--ink);margin-top:16px;line-height:1.05}
+.sheet .help{font-size:14.5px;color:#2b3350;margin-top:6px}
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;margin-top:10px}
+.f{display:block;padding-top:14px}
+.f span{position:static;width:auto;height:auto;clip:auto;display:block;font-size:12.5px;font-weight:700;color:var(--ink);letter-spacing:.01em}
+.f.svc{grid-column:span 2;order:5}.f.year{order:1}.f.make{order:2}.f.model{order:3}.f.zip{order:4}
+input,select{width:100%;height:40px;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;background:transparent;padding:2px 2px 0;font-family:Kalam,cursive;font-size:22px;color:var(--graphite);appearance:none;-webkit-appearance:none}
+select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231B3A8C' stroke-width='2'/%3E%3C/svg%3E") right 4px center/12px no-repeat}
+input::placeholder{color:#9aa3bd}
+select:invalid{color:#9aa3bd}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin-top:20px;font-size:15px;font-weight:600;color:var(--ink-deep)}
+.checks li{display:flex;align-items:center;gap:9px}
+.checks li::before{content:"✓";font-family:Kalam,cursive;font-weight:700;font-size:22px;line-height:.8;color:var(--stamp);width:18px;height:18px;border:1.5px solid var(--ink);display:grid;place-items:center;padding-bottom:6px;flex:none}
+button[type=submit]{width:100%;margin-top:20px;height:54px;border:0;border-radius:4px;background:var(--ink);color:#fff;font-family:"Libre Franklin";font-weight:700;font-size:18px;cursor:pointer}
+button[type=submit]:hover{background:var(--ink-deep)}
+.secure{font-size:13px;color:#3a4368;display:flex;gap:6px;align-items:center;margin-top:12px}
+@media (prefers-reduced-motion:no-preference){.sheet{transition:transform .25s}.sheet:focus-within{transform:rotate(0)}}
+@media (max-width:1080px){
+  .top nav{display:none}.top nav.open{display:flex;flex-direction:column;position:absolute;top:78px;left:0;right:0;background:var(--canary);padding:14px 28px 20px;z-index:9;gap:14px;border-bottom:2px solid var(--ink)}
+  .menu{display:block}.tel{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:36px}
+  .sheet{max-width:560px}
+}
+@media (max-width:760px){
+  .book{display:none}.tel{font-size:15px;padding:8px 10px}
+  h1{font-size:11.6vw}
+  .photo{margin-top:26px}
+  .sheet{transform:none}.sheet form{padding:20px 18px}.callno b{font-size:19px}.sheet-head img{height:32px}
+  .top .wrap{background-position:18px 100%;background-size:calc(100% - 36px) 2px}
+  .sheet::before{transform:translate(6px,8px) rotate(.6deg)}
+  .checks{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/><path fill="currentColor" d="M7 13h3v3H7zm7 0h3v3h-3z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path fill="none" stroke="#141a23" stroke-width="2.4" d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15 8.5c-.6-.9-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.3 0 3.3 6 1.9 6 5 0 1.4-1.3 2.4-3 2.4-1.4 0-2.6-.6-3.2-1.6M12 5v2m0 10v2"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3 6.9 7.5.6-5.7 5 1.7 7.4L12 18l-6.5 3.9 1.7-7.4-5.7-5 7.5-.6z"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path fill="currentColor" d="M5 11 6.8 6.2A2 2 0 0 1 8.7 5h6.6a2 2 0 0 1 1.9 1.2L19 11a2 2 0 0 1 2 2v4h-2v2h-3v-2H8v2H5v-2H3v-4a2 2 0 0 1 2-2zm2.2 0h9.6l-1.3-3.6a.6.6 0 0 0-.6-.4H9.1a.6.6 0 0 0-.6.4zM6.5 15a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 2h9l4 4v8M6 2v20h8M8 9h8M8 13h6M8 17h3"/><circle cx="18" cy="18" r="4.5" fill="currentColor"/><path fill="none" stroke="#fff" stroke-width="1.6" d="m16 18 1.4 1.4L20 17"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="currentColor" d="M22.7 19 13.6 9.9c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1a1 1 0 0 0 1.4 0l2.3-2.3a1 1 0 0 0 .1-1.4"/></symbol>
+  <symbol id="i-brake" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M16 3.5a10 10 0 0 1 4.5 4.5l-3 1.5a7 7 0 0 0-3-3z"/></symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M7 8h6l2 2h3v3h2v-3h1v8h-1v-3h-2v3h-4l-2 2H8l-2-2H4v-3H2v-4h2v-2h3zM9 5h5"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 8h18v12H3zM6 8V5h3v3m6 0V5h3v3"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 14h4m-2-2v4m6-2h4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path fill="currentColor" d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.3 7.3 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.3 7.3 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.3 7.3 0 0 0 1.7 1L11 21h4l.4-2.9a7.3 7.3 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7" transform="translate(-1)"/></symbol>
+  <symbol id="i-spring" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 2h8M8 22h8M7 5l10 2M7 9l10 2M7 13l10 2M7 17l10 2"/></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3s-6 6.6-6 11a6 6 0 0 0 12 0c0-4.4-6-11-6-11"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12.5 12H22m-3 0v3m-3-3v2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8m-7 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6m14 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6M12 13c-3.3 0-6 1.8-6 4v3h12v-3c0-2.2-2.7-4-6-4m-7 1c-2.2 0-4 1.2-4 2.7V20h3v-3c0-1.1.4-2.1 1-3m14 0c.6.9 1 1.9 1 3v3h3v-3.3c0-1.5-1.8-2.7-4-2.7"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M6 10V8a6 6 0 1 1 12 0v2h1v12H5V10zm2 0h8V8a4 4 0 1 0-8 0z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7m0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><img src="../images/logo-transparent.png" alt="AM Auto Repair Mobile"></a>
+  <button class="menu" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <nav><a href="#top" aria-current="page">Home</a><a href="#">Services</a><a href="#">Get a Quote</a><a href="#">How It Works</a><a href="#">Reviews</a><a href="#">Service Area</a><a href="#">FAQ</a></nav>
+  <a class="tel" href="tel:+13018066217"><svg class="ico"><use href="#i-phone"/></svg>(301) 806-6217</a>
+  <a class="book" href="#quote">Book appointment</a>
+</div></header>
+<main id="top" class="hero"><div class="wrap">
+  <div>
+    <h1>Mobile auto repair that comes to you</h1>
+    <p class="places">Home, work or office.</p>
+    <p class="lead">Professional, convenient, and reliable mobile mechanic service throughout Maryland, DC &amp; Northern Virginia.</p>
+    <figure class="photo"><img src="../images/hero-mechanic-van.jpg" alt="AM Auto Repair Mobile mechanic working on a customer's SUV in their driveway, with the work van parked on the street">
+      <figcaption>Battery job, done in the driveway.</figcaption></figure>
+  </div>
+  <div class="sheet" id="quote">
+    <form id="quoteForm">
+      <div class="sheet-head"><img src="../images/logo-transparent.png" alt=""><p class="callno">Call or text<b>(301) 806-6217</b></p></div>
+      <h2>Get your quote</h2>
+      <p class="help">Tell us about your vehicle and what you need. We'll get back to you with a fast, no-obligation estimate.</p>
+      <div class="rows"><label class="f zip"><span>ZIP code</span><input name="zip" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" placeholder="20910" required></label><label class="f year"><span>Year</span><select name="year" id="year" required><option value="">Year</option></select></label><label class="f make"><span>Make</span><select name="make" required><option value="">Make</option><option>Acura</option><option>Audi</option><option>BMW</option><option>Buick</option><option>Cadillac</option><option>Chevrolet</option><option>Chrysler</option><option>Dodge</option><option>Ford</option><option>GMC</option><option>Honda</option><option>Hyundai</option><option>Infiniti</option><option>Jeep</option><option>Kia</option><option>Lexus</option><option>Lincoln</option><option>Mazda</option><option>Mercedes-Benz</option><option>Nissan</option><option>Ram</option><option>Subaru</option><option>Tesla</option><option>Toyota</option><option>Volkswagen</option><option>Volvo</option><option>Other</option></select></label><label class="f model"><span>Model</span><input name="model" placeholder="Camry" required></label><label class="f svc"><span>Service needed</span><select name="service" required><option value="">What service do you need?</option><option>Brake Pads &amp; Rotors</option><option>Diagnostics</option><option>Battery Replacement</option><option>Starter Replacement</option><option>Alternator Replacement</option><option>Tune-Up</option><option>Suspension Repair</option><option>No-Start Diagnosis</option><option>Oil Change</option><option>Something else</option></select></label></div>
+      <ul class="checks"><li>Professional service</li><li>Upfront pricing</li><li>We come to you</li><li>5-star reviews</li></ul>
+      <button type="submit">Get my quote</button>
+      <div class="secure"><svg class="ico" style="width:14px;height:14px"><use href="#i-lock"/></svg>Your information is safe and secure.</div>
+    </form>
+  </div>
+</div></main>
+<script>
+  const ys=document.getElementById('year');for(let y=new Date().getFullYear()+1;y>=1990;y--)ys.add(new Option(y,y));
+  document.getElementById('quoteForm').addEventListener('submit',e=>e.preventDefault());
+  document.querySelector('.menu')?.addEventListener('click',()=>document.querySelector('.top nav').classList.toggle('open'));
+</script>
+</body>
+</html>
