@@ -4,10 +4,11 @@ Single-page site (`index.html`). Open it in a browser. No build step.
 
 ## Photos (`images/`)
 AI-generated with the AM logo:
-- `hero-mechanic-van.jpg`: mechanic working under the hood, with the branded van in a customer's driveway
-- `van-driveway.jpg`: van with its tool shelves open, parked at a home
+- `hero-under-hood.jpg`: homepage hero. Mechanic under the hood in a customer's driveway, van parked on the street
+- `driveway-battery.jpg`: battery install on a blue SUV in a driveway, van on the street
+- `driveway-wide.jpg`: wide driveway shot with a silver SUV (used in the direction mockups)
 - `mechanic-battery-office.jpg`: battery install in an office parking lot
-- `brakes.jpg`: brake rotor and pad close-up for the $60 promo
+- `brake-job.jpg`: brake pad replacement in a driveway, for the $60 promo
 
 ## Quote requests
 Every "Get a Quote" and "Book Appointment" button opens a 4-step form: vehicle → service → contact → send.
