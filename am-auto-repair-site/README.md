@@ -2,6 +2,12 @@
 
 Single-page site (`index.html`). Open it in a browser. No build step.
 
+## Design
+The homepage uses the "Livery" direction: it is painted like the work van (van white, tire black, one orange stripe,
+dark bands for the quote bar and offers), with Sofia Sans Extra Condensed for headings and Sofia Sans for text.
+The three hero mockups it was chosen from are in `directions/`.
+To go back to the previous look, restore `index.html` from commit `e5dc332`.
+
 ## Photos (`images/`)
 AI-generated with the AM logo:
 - `hero-under-hood.jpg`: homepage hero. Mechanic under the hood in a customer's driveway, van parked on the street
